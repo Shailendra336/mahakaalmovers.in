@@ -1,12 +1,13 @@
+
 // =============================================
 // SHREE MAHAKAAL PACKERS & MOVERS - SCRIPT.JS
 // =============================================
 
 // CONTACT DETAILS
-const BUSINESS_EMAIL = "alok235212@gmail.com";
+const BUSINESS_EMAIL = "shailendrasingh@mahakaalmovers.in";
 
 // Include country code (e.g., 91) without + or spaces when using wa.me links.
-const BUSINESS_WHATSAPP = "916394280145";
+const BUSINESS_WHATSAPP = "918770100336";
 
 // =============================================
 // QUOTE MODAL FUNCTIONS
